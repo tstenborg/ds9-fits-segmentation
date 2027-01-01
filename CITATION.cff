@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+title: "DS9 FITS Segmentation with Linux and macOS Shell Script Metaprogramming"
+message: "If you use this repository, please cite it using these metadata."
+type: software
+authors:
+  - given-names: Travis
+    family-names: Stenborg
+    orcid: "https://orcid.org/0000-0002-2693-9628"
+repository-code: "https://github.com/tstenborg/ds9-fits-segmentation"
+abstract: >-
+  This repository holds digital resources associated with the article 'DS9 FITS
+  Segmentation with Linux and macOS Shell Script Metaprogramming'. That article
+  describes shell script metaprogramming of the astronomical file viewer DS9,
+  to segment FITS files into smaller images. The script has two modes, a single
+  mode for one FITS file per DS9 frame, and a dual mode for two FITS files per
+  DS9 frame, such as complementary narrowband and broadband filter exposures.
+  Compatibility has been confirmed with multiple Linux distributions (Debian,
+  Kali Linux, openSUSE, Ubuntu) and macOS.
+keywords:
+  - DS9
+  - IRAF
+  - shell
+preferred-citation:
+  authors:
+    - given-names: "Travis N."
+      family-names: Stenborg
+  collection-title: "Astronomical Data Analysis Software and Systems XXXV"
+  conference:
+    # "conference, name" appears in BibTeX format only, as "series".
+    name: "Astronomical Society of the Pacific Conference Series, volume TBD"
+  editors:
+    # "editors" appear in BibTeX format only, as "editor".
+    - given-names: Kai
+      family-names: Polsterer
+    - given-names: Stefan
+      family-names: Wagner
+  # "notes" values should be formatted as single lines.
+  notes: "Proceedings of Astronomical Data Analysis Software and Systems (ADASS) XXXV, a conference held in Görlitz, Germany, 09 to 13 Nov, 2025."
+  publisher:
+    # "publisher, name" appears in BibTeX format only, as "publisher".
+    name: "Astronomical Society of the Pacific"
+  title: "DS9 FITS Segmentation with Linux and macOS Shell Script Metaprogramming"
+  type: "conference-paper"
+  volume: TBD  # Appears in APA format only.
+  status: "in-press"
